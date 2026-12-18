@@ -71,4 +71,3 @@ jobs:
         with:
           name: android4-apk
           path: build/apk/app-debug-v1.apk
-
